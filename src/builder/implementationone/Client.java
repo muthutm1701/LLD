@@ -5,6 +5,10 @@ public class Client {
         UserExamParameters params=new UserExamParameters();
         params.engMarks=29;
         params.name="AAA";
-        UserExam userExam =new UserExam(params);
+        try{
+        UserExam userExam =new UserExam(params);}
+        catch(Exception exp){
+            System.out.println("some params are wrong ");
+        }
     }
 }
